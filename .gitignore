@@ -1,9 +1,9 @@
 # Ignore virtual docs
 .virtual_documents/
 
-# Ignore large datasets
-*.json
-*.csv
+# Ignore large datasets (only your dataset folder)
+dataset/
+data/
 *.sqlite
 *.db
 
