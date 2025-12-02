@@ -1,0 +1,19 @@
+# Ignore virtual docs
+.virtual_documents/
+
+# Ignore large datasets
+*.json
+*.csv
+*.sqlite
+*.db
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore Python environment files
+__pycache__/
+*.pyc
+.env
